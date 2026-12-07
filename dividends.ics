@@ -4,21 +4,39 @@ PRODID:-//Dividend Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:NKE-20261201@dividend-calendar.github.io
-DTSTAMP:20261130T185442Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:NKE dividend ex-date
-DESCRIPTION:Ex-dividend date for Nike (NKE). Dividend amount reported: 0.
- 41 . Payment date: 2027-01-04.
-END:VEVENT
-BEGIN:VEVENT
 UID:GOOGL-20261207@dividend-calendar.github.io
-DTSTAMP:20261130T185442Z
+DTSTAMP:20261207T185829Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:GOOGL dividend ex-date
 DESCRIPTION:Ex-dividend date for Alphabet Class A (GOOGL). Dividend amoun
  t reported: 0.22 . Payment date: 2026-12-14.
+END:VEVENT
+BEGIN:VEVENT
+UID:AXP-20270108@dividend-calendar.github.io
+DTSTAMP:20261207T185829Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:AXP dividend ex-date
+DESCRIPTION:Ex-dividend date for American Express (AXP). Dividend amount 
+ reported: 0.95 . Payment date: 2027-02-10.
+END:VEVENT
+BEGIN:VEVENT
+UID:MA-20270108@dividend-calendar.github.io
+DTSTAMP:20261207T185829Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:MA dividend ex-date
+DESCRIPTION:Ex-dividend date for Mastercard (MA). Dividend amount reporte
+ d: 1.0 . Payment date: 2027-02-09.
+END:VEVENT
+BEGIN:VEVENT
+UID:MSFT-20270218@dividend-calendar.github.io
+DTSTAMP:20261207T185829Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:MSFT dividend ex-date
+DESCRIPTION:Ex-dividend date for Microsoft (MSFT). Dividend amount report
+ ed: 0.98 . Payment date: 2027-03-11.
 END:VEVENT
 END:VCALENDAR
